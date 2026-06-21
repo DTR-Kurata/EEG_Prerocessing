@@ -216,3 +216,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EEG / BCI data
+*.fif
+*.edf
+*.bdf
+*.gdf
+
+# EEGLAB
+*.set
+*.fdt
+
+# BrainVision
+*.vhdr
+*.eeg
+*.vmrk
+
+# MATLAB
+*.mat
+
+# MNE outputs
+*-ica.fif
+*-epo.fif
+*-raw.fif
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+*.mat
+.vscode/
